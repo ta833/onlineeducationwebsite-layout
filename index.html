@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+        }
+          /* Search Bar */
+        .search-bar input {
+            border-radius: 25px;
+            padding-left: 40px;
+        }
+        .search-icon {
+            position: absolute;
+            left: 15px;
+            top: 10px;
+            color: gray;
+        }
+
+        /* hero section */
+        .hero-img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* Contact Section Box */
+        .contact-box {
+            background: linear-gradient(to bottom, #d7f0ff, #dff5ff);
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+
+        .hero {
+            background: url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1') center/cover no-repeat;
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-shadow: 2px 2px 5px #000;
+        }
+        .category-card img,
+        .course-card img,
+        .instructor-card img,
+        .expert-card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+        }
+        .footer {
+            background: #e8ffcf;
+        }
+        /* Footer */
+        footer {
+            background: #e8f8ff;
+            padding: 30px 0;
+            margin-top: 40px;
+        }
+
+        .footer-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .footer-social i {
+            font-size: 18px;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+   <!-- HEADER -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top py-2">
+    <div class="container-fluid">
+
+        <img src="indlogo.jpg" width="45">
+        <span class="ms-2 fw-bold">Creative learn</span>
+
+        <!-- Search Bar -->
+        <div class="position-relative mx-auto search-bar" style="width: 400px;">
+            <i class="bi bi-search search-icon"></i>
+            <input type="text" class="form-control" placeholder="Search Course" />
+        </div>
+
+        <!-- Icons -->
+        <div class="d-flex align-items-center gap-3">
+            <i class="bi bi-heart"></i>
+            <i class="bi bi-bell"></i>
+            <img src="https://i.pravatar.cc/40" width="40" class="rounded-circle">
+        </div>
+
+    </div>
+</nav>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm">
+    <div class="container-fluid">
+        <ul class="navbar-nav mx-auto fw-semibold gap-3">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="my course.html">Courses</a></li>
+            <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+            <li class="nav-item"><a class="nav-link" href="subscribtions.html">Subscriptions</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blogs</a></li>
+            <li class="nav-item">
+                <a class="nav-link text-primary fw-bold" href="contact.html">Contact us</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About us</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<div class="container mt-4">
+    <img src="ind1.jpg" class="hero-img shadow">
+</div>
+
+
+    <!-- TOP CATEGORIES -->
+    <div class="container py-5">
+        <h3 class="text-center mb-4 fw-bold">Top Categories</h3>
+        <div class="row g-4">
+            <div class="col-6 col-md-3 text-center">
+                <div class="card category-card p-3 shadow-sm">
+                    <img src="ind2.jpg" alt="">
+                    <h6 class="mt-2">Design</h6>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 text-center">
+                <div class="card category-card p-3 shadow-sm">
+                    <img src="ind3.jpg" alt="">
+                    <h6 class="mt-2">Development</h6>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 text-center">
+                <div class="card category-card p-3 shadow-sm">
+                    <img src="ind4.jpg" alt="">
+                    <h6 class="mt-2">Business</h6>
+                </div>
+            </div>
+            <div class="col-6 col-md-3 text-center">
+                <div class="card category-card p-3 shadow-sm">
+                    <img src="ind5.jpg" alt="">
+                    <h6 class="mt-2">Marketing</h6>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- POPULAR COURSES -->
+    <div class="container py-5">
+        <h3 class="text-center mb-4 fw-bold">Popular Courses</h3>
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="card course-card shadow-sm">
+                    <img src="pop1.jpg" alt="">
+                    <div class="p-3">
+                        <h6>Web Development</h6>
+                        <p class="small text-muted">$49.99</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card course-card shadow-sm">
+                    <img src="pop2.jpg" alt="">
+                    <div class="p-3">
+                        <h6>AI & ML</h6>
+                        <p class="small text-muted">$59.99</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card course-card shadow-sm">
+                    <img src="pop3.jpg" alt="">
+                    <div class="p-3">
+                        <h6>Graphic Design</h6>
+                        <p class="small text-muted">$39.99</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card course-card shadow-sm">
+                    <img src="pop4.jpg" alt="">
+                    <div class="p-3">
+                        <h6>Cloud Computing</h6>
+                        <p class="small text-muted">$69.99</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- INSTRUCTORS -->
+    <div class="container py-5">
+        <h3 class="text-center mb-4 fw-bold">Our Instructors</h3>
+        <div class="row g-4">
+            <div class="col-md-3 text-center">
+                <div class="card instructor-card shadow-sm p-2">
+                    <img src="ins1.jpg" alt="">
+                    <h6 class="mt-2">John Doe</h6>
+                    <p class="small text-muted">Web Developer</p>
+                </div>
+            </div>
+            <div class="col-md-3 text-center">
+                <div class="card instructor-card shadow-sm p-2">
+                    <img src="ins2.jpg" alt="">
+                    <h6 class="mt-2">Sarah Sam</h6>
+                    <p class="small text-muted">AI Expert</p>
+                </div>
+            </div>
+            <div class="col-md-3 text-center">
+                <div class="card instructor-card shadow-sm p-2">
+                    <img src="ins3.jpg" alt="">
+                    <h6 class="mt-2">Adam Blue</h6>
+                    <p class="small text-muted">Designer</p>
+                </div>
+            </div>
+            <div class="col-md-3 text-center">
+                <div class="card instructor-card shadow-sm p-2">
+                    <img src="ins4.jpg" alt="">
+                    <h6 class="mt-2">Emily Rose</h6>
+                    <p class="small text-muted">Marketing</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FEEDBACK -->
+    <div class="container py-5">
+        <h3 class="text-center fw-bold mb-4">Our Students Feedback</h3>
+        <div class="bg-primary text-white p-4 rounded">
+            <p>⭐ "This is the best learning platform I have ever used!"</p>
+            <p>⭐ "Amazing courses and excellent instructors!"</p>
+            <p>⭐ "Very user-friendly and helpful resources."</p>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+     <!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="row text-center text-md-start">
+
+            <div class="col-md-3 mb-3">
+                <img src="indlogo.jpg" width="60">
+                <p class="mt-2">Creative learn</p>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <p class="footer-title">About Us</p>
+                <p>Who We Are<br>How It Works<br>Success<br>Courses</p>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <p class="footer-title">Quick Links</p>
+                <p>Browse<br>Categories<br>Support<br>Blog</p>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <p class="footer-title">Contact & Social</p>
+                <p>123 Saik Street, Chennai, TN<br>+91-7867980-688<br>learn@creativelearn.com</p>
+
+                <div class="footer-social">
+                    <i class="bi bi-facebook"></i>
+                    <i class="bi bi-instagram"></i>
+                    <i class="bi bi-twitter"></i>
+                    <i class="bi bi-youtube"></i>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="text-center mt-3">© 2025 Creative learn. All rights reserved.<br>
+            Terms & Conditions | Privacy Policy</p>
+    </div>
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

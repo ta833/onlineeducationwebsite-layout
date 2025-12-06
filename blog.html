@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blogs - Creative Learn</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: #f5fbff;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Search bar styling */
+        .search-box {
+            position: relative;
+            width: 340px;
+        }
+        .search-box input {
+            border-radius: 25px;
+            padding-left: 40px;
+        }
+        .search-box i {
+            position: absolute;
+            top: 10px;
+            left: 12px;
+            color: gray;
+        }
+
+        .blog-card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            display: flex;
+            gap: 20px;
+            margin-bottom: 20px;
+            align-items: center;
+            border: 1px solid #eaeaea;
+        }
+
+        .blog-card img {
+            width: 180px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        footer {
+            background: #e8f7ff;
+            padding: 40px 0;
+            margin-top: 50px;
+        }
+
+        .footer-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .footer-social i {
+            font-size: 18px;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- TOP NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top py-2">
+    <div class="container-fluid">
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Books-aj.svg_aj_ashton_01.svg/512px-Books-aj.svg_aj_ashton_01.svg.png" width="45">
+        <span class="fw-bold ms-2">Creative learn</span>
+
+        <div class="mx-auto search-box">
+            <i class="bi bi-search"></i>
+            <input type="text" class="form-control" placeholder="Search Course">
+        </div>
+
+        <div class="d-flex align-items-center gap-3">
+            <i class="bi bi-heart"></i>
+            <i class="bi bi-bell"></i>
+            <img src="https://i.pravatar.cc/40" class="rounded-circle">
+        </div>
+
+    </div>
+</nav>
+
+<!-- MENU BAR -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm">
+    <div class="container-fluid">
+        <ul class="navbar-nav mx-auto fw-semibold gap-3">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="my course.html">Courses</a></li>
+            <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+            <li class="nav-item"><a class="nav-link" href="subscribtions.html">Subscriptions</a></li>
+            <li class="nav-item">
+                <a class="nav-link text-primary fw-bold" href="blog.html">Blogs</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact us</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About us</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- HEADING -->
+<div class="container text-center mt-4">
+    <h4>Latest From Our Blogs</h4>
+    <p class="text-secondary">Insight, tips, and resources to help you grow.</p>
+</div>
+
+<!-- BLOG LIST -->
+<div class="container mt-4">
+
+    <!-- BLOG 1 -->
+    <div class="blog-card shadow-sm">
+        <img src="blog1.jpg">
+        <div>
+            <h5>1. Why Students Should Take Notes</h5>
+            <p class="text-secondary mb-0">
+                Discover the power of handwritten or digital note-taking. Learn how capturing key ideas helps with memory retention and enhances your understanding of lessons.
+            </p>
+        </div>
+    </div>
+
+    <!-- BLOG 2 -->
+    <div class="blog-card shadow-sm">
+        <img src="blog2.jpg">
+        <div>
+            <h5>2. Overcoming Computer Fatigue</h5>
+            <p class="text-secondary mb-0">
+                Spending hours in front of a screen? This article shares practical tips to reduce eye strain, improve posture, and maintain focus during long study sessions.
+            </p>
+        </div>
+    </div>
+
+    <!-- BLOG 3 -->
+    <div class="blog-card shadow-sm">
+        <img src="blog3.jpg">
+        <div>
+            <h5>3. 7 Tools for Effective Remote Learning</h5>
+            <p class="text-secondary mb-0">
+                Explore tools that make remote learning smoother — from video platforms to productivity apps that boost engagement and time management.
+            </p>
+        </div>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="row text-center text-md-start">
+
+            <div class="col-md-3 mb-3">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Books-aj.svg_aj_ashton_01.svg/512px-Books-aj.svg_aj_ashton_01.svg.png" width="60">
+                <p class="mt-2">Creative learn</p>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <p class="footer-title">About Us</p>
+                <p>Who We Are<br>Our Mission<br>How It Works<br>Courses</p>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <p class="footer-title">Quick Links</p>
+                <p>Browse<br>Packages<br>Help Center<br>Blog</p>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <p class="footer-title">Contact & Social</p>
+                <p>123 Sai St., Chennai, TN<br>
+                    +91-7867-988-688<br>
+                    learn@creativelearn.com</p>
+
+                <div class="footer-social">
+                    <i class="bi bi-facebook"></i>
+                    <i class="bi bi-instagram"></i>
+                    <i class="bi bi-twitter"></i>
+                    <i class="bi bi-youtube"></i>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="text-center mt-3 mb-0">© 2025 Creative learn. All rights reserved.</p>
+        <p class="text-center">Terms & Conditions | Privacy Policy</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

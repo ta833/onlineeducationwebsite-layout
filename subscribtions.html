@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscriptions - Creative Learn</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.2/font/bootstrap-icons.css" rel="stylesheet">
+
+    <style>
+        body {
+            background: #f5fbff;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Search Bar */
+        .search-box {
+            position: relative;
+            width: 350px;
+        }
+        .search-box input {
+            border-radius: 25px;
+            padding-left: 40px;
+        }
+        .search-box i {
+            position: absolute;
+            top: 10px;
+            left: 12px;
+            color: gray;
+        }
+
+        .plan-card {
+            background: #0d6efd;
+            color: white;
+            border-radius: 10px;
+            padding: 25px;
+            text-align: center;
+            min-height: 260px;
+        }
+        .plan-card img {
+            width: 90px;
+            height: 90px;
+            border-radius: 50%;
+            object-fit: cover;
+            background: white;
+            padding: 5px;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background: #e8f7ff;
+            padding: 40px 0;
+            margin-top: 50px;
+        }
+
+        .footer-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- TOP NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm py-2 sticky-top">
+    <div class="container-fluid">
+
+        <img src="indlogo.jpg" width="45">
+        <span class="fw-bold ms-2">Creative learn</span>
+
+        <div class="mx-auto search-box">
+            <i class="bi bi-search"></i>
+            <input type="text" class="form-control" placeholder="Search Course">
+        </div>
+
+        <div class="d-flex align-items-center gap-3">
+            <i class="bi bi-heart"></i>
+            <i class="bi bi-bell"></i>
+            <img src="https://i.pravatar.cc/40" class="rounded-circle">
+        </div>
+
+    </div>
+</nav>
+
+<!-- MENU NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm">
+    <div class="container-fluid">
+        <ul class="navbar-nav mx-auto fw-semibold gap-3">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="my course.html">Courses</a></li>
+            <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+            <li class="nav-item">
+                <a class="nav-link fw-bold text-primary" href="subscribtions.html">Subscriptions</a>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blogs</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact us</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About us</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<div class="container mt-4">
+
+    <h4 class="fw-bold">Unlock Your Learning Potential</h4>
+    <p class="text-secondary">
+        Choose the right plan to match your learning journey. Whether you're exploring new skills, leveling up
+        your career, or learning as a team — we’ve got a plan for you.
+    </p>
+
+    <!-- PLAN CARDS -->
+    <div class="row mt-4 g-4">
+
+        <!-- Free Plan -->
+        <div class="col-md-4">
+            <div class="plan-card shadow">
+                <img src="https://i.pinimg.com/736x/44/f3/19/44f3190a59384a4ccb4cde22dfd4d2d4.jpg">
+                <h5 class="fw-bold">Free Plan</h5>
+                <p>Rupees 0/Month</p>
+                <p>Access to free courses<br>Full Content library<br>Community Support</p>
+                <button class="btn btn-light px-4">Get Started</button>
+            </div>
+        </div>
+
+        <!-- Standard Plan -->
+        <div class="col-md-4">
+            <div class="plan-card shadow">
+                <img src="https://i.pinimg.com/736x/a5/8e/61/a58e6182ebc3392fda99f5b251c7f948.jpg">
+                <h5 class="fw-bold">Standard Plan</h5>
+                <p>Rupees 2500/Month</p>
+                <p>Access to free courses<br>Full Content library<br>Community Support</p>
+                <button class="btn btn-dark px-4">Subscribe</button>
+            </div>
+        </div>
+
+        <!-- Premium Plan -->
+        <div class="col-md-4">
+            <div class="plan-card shadow">
+                <img src="https://i.pinimg.com/736x/f9/7a/f1/f97af16203a7e4e8e5343334f38ebb9e.jpg">
+                <h5 class="fw-bold">Premium Plan</h5>
+                <p>Rupees 2500/Month</p>
+                <p>Access to free courses<br>Full Content library<br>Community Support</p>
+                <button class="btn btn-dark px-4">Subscribe</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="row text-center text-md-start">
+
+            <div class="col-md-3 mb-3">
+                <img src="indlogo.jpg" width="60">
+                <p class="mt-2">Creative learn</p>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <p class="footer-title">About Us</p>
+                <p>Who We Are<br>Our Mission<br>How It Works<br>Success<br>Courses</p>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <p class="footer-title">Quick Links</p>
+                <p>Browse<br>Packages<br>Categories<br>Support<br>Blog</p>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <p class="footer-title">Contact & Social</p>
+                <p>123 saik Street, Chennai, TN<br>
+                    +91-7867-980-688<br>
+                    learn@creativelearn.com</p>
+
+                <div>
+                    <i class="bi bi-facebook me-2"></i>
+                    <i class="bi bi-instagram me-2"></i>
+                    <i class="bi bi-twitter me-2"></i>
+                    <i class="bi bi-youtube"></i>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="text-center mt-3 mb-0">© 2025 Creative learns. All rights reserved.</p>
+        <p class="text-center">Terms & Conditions | Privacy Policy</p>
+    </div>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

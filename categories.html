@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories Page</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <style>
+        body {
+            background: #f5f9ff;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Header */
+        .search-bar input {
+            border-radius: 25px;
+            padding-left: 40px;
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 15px;
+            top: 10px;
+            color: gray;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #0077ff !important;
+        }
+
+        /* Sidebar */
+        .sidebar-box {
+            background: #e6f3ff;
+            padding: 20px;
+            border-radius: 12px;
+            height: 100%;
+        }
+
+        .sidebar-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        /* Course Cards */
+        .course-card {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            background: white;
+            transition: 0.3s;
+        }
+
+        .course-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .course-img {
+            height: 180px;
+            object-fit: cover;
+            width: 100%;
+        }
+
+        .subscribe-btn {
+            background: #007bff;
+            border: none;
+            padding: 6px 12px;
+            border-radius: 6px;
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            background: #e8f8ff;
+            padding: 30px 0;
+            margin-top: 30px;
+        }
+
+        .footer-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .footer-social i {
+            font-size: 18px;
+            margin-right: 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm sticky-top py-2">
+    <div class="container-fluid">
+
+        <img src="indlogo.jpg" width="45">
+        <span class="ms-2 fw-bold">Creative learn</span>
+
+        <!-- Search -->
+        <div class="position-relative mx-auto search-bar" style="width: 400px;">
+            <i class="bi bi-search search-icon"></i>
+            <input type="text" class="form-control" placeholder="Search Course">
+        </div>
+
+        <!-- Icons -->
+        <div class="d-flex align-items-center gap-3">
+            <i class="bi bi-heart"></i>
+            <i class="bi bi-bell"></i>
+            <img src="https://i.pravatar.cc/40" class="rounded-circle" width="40">
+        </div>
+    </div>
+</nav>
+
+<!-- Navigation Menu -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm">
+    <div class="container-fluid">
+        <ul class="navbar-nav mx-auto gap-3 fw-semibold">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="my course.html">Courses</a></li>
+            <li class="nav-item"><a class="nav-link active text-primary" href="categories.html">Categories</a></li>
+            <li class="nav-item"><a class="nav-link" href="subscribtions.html">Subscriptions</a></li>
+            <li class="nav-item"><a class="nav-link" href="blog.html">Blogs</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact us</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">About us</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- MAIN CONTENT -->
+<div class="container-fluid mt-4">
+    <div class="row">
+
+        <!-- SIDEBAR -->
+        <div class="col-md-3">
+            <div class="sidebar-box">
+
+                <h6 class="sidebar-title"><i class="bi bi-funnel"></i> Filter Categories</h6>
+
+                <p class="fw-bold mt-3">Types of Courses</p>
+                <ul class="list-unstyled">
+                    <li>UI/UX Designing</li>
+                    <li>Full Stack Development</li>
+                    <li>Python</li>
+                    <li>Machine Learning</li>
+                    <li>Mobile App Development</li>
+                </ul>
+
+                <p class="fw-bold mt-3">Special Offer</p>
+                <ul class="list-unstyled">
+                    <li>Discount Available</li>
+                    <li>Offer Includes</li>
+                </ul>
+
+                <p class="fw-bold mt-3">Prices Section</p>
+                <ul class="list-unstyled">
+                    <li>₹500–₹1000</li>
+                    <li>₹1000–₹2500</li>
+                    <li>₹2500 & Above</li>
+                </ul>
+
+                <p class="fw-bold mt-3">Ratings</p>
+                <ul class="list-unstyled">
+                    <li>⭐⭐⭐⭐⭐</li>
+                    <li>⭐⭐⭐⭐</li>
+                </ul>
+
+                <button class="btn btn-primary mt-3">Submit</button>
+            </div>
+        </div>
+
+        <!-- COURSE GRID -->
+        <div class="col-md-9">
+            <div class="row g-4">
+
+                <!-- **Repeatable Course Card** -->
+                <script>
+                    var courses = [
+                        "UI/UX Design", "Full Stack Development", "Python for Beginners",
+                        "Data Analytics", "Excel for Office Use", "Business Strategy",
+                        "Machine Learning", "Frontend Development", "SEO for Beginners"
+                    ];
+                </script>
+
+                <script>
+                    courses.forEach((course, index) => {
+                        document.write(`
+                            <div class="col-md-4">
+                                <div class="course-card">
+                                    <img src="https://source.unsplash.com/400x300/?technology,computer,${index}" class="course-img">
+                                    <div class="p-3">
+                                        <h6 class="fw-bold">${course}</h6>
+                                        <p style="font-size:14px;">4 Months | Rs.2,500/Mon</p>
+                                        <button class="subscribe-btn">Subscribe</button>
+                                    </div>
+                                </div>
+                            </div>
+                        `);
+                    });
+                </script>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="row text-center text-md-start">
+
+            <div class="col-md-3 mb-3">
+                <img src="indlogo.jpg"
+                     width="60">
+                <p class="mt-2">Creative learn</p>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <p class="footer-title">About Us</p>
+                <p>Who We Are<br>How It Works<br>Success<br>Courses</p>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <p class="footer-title">Quick Links</p>
+                <p>Browse<br>Categories<br>Support<br>Blog</p>
+            </div>
+
+            <div class="col-md-3 mb-3">
+                <p class="footer-title">Contact & Social</p>
+                <p>123 Saik Street, Chennai💙<br>+91 7867980-688<br>learn@creativelearn.com</p>
+
+                <div class="footer-social">
+                    <i class="bi bi-facebook"></i>
+                    <i class="bi bi-instagram"></i>
+                    <i class="bi bi-twitter"></i>
+                    <i class="bi bi-youtube"></i>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="text-center mt-3">© 2025 Creative learn — All rights reserved.</p>
+    </div>
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
